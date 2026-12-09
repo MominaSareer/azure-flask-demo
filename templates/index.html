@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Hub | Academic Portal</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #263247;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #60a5fa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #172554, #2563eb);
+            padding: 85px 10%;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            line-height: 1.8;
+            color: #dbeafe;
+        }
+
+        .hero a {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 23px;
+            background: #60a5fa;
+            color: #172554;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 84%;
+            max-width: 1100px;
+            margin: 55px auto;
+        }
+
+        .section-heading {
+            margin-bottom: 25px;
+        }
+
+        .section-heading h2 {
+            color: #172554;
+            font-size: 26px;
+        }
+
+        .section-heading p {
+            color: #64748b;
+            margin-top: 7px;
+        }
+
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .course-card {
+            background: white;
+            padding: 25px;
+            border-radius: 9px;
+            border: 1px solid #e2e8f0;
+            transition: 0.2s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+        }
+
+        .course-card .number {
+            color: #2563eb;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .course-card h3 {
+            margin: 12px 0;
+            color: #172554;
+        }
+
+        .course-card p {
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .announcements {
+            background: white;
+            padding: 25px;
+            border-radius: 9px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .announcement {
+            padding: 17px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .announcement:last-child {
+            border-bottom: none;
+        }
+
+        .announcement h3 {
+            font-size: 16px;
+            color: #1e40af;
+            margin-bottom: 6px;
+        }
+
+        .announcement p {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .about {
+            background: #eaf1ff;
+            padding: 35px;
+            border-radius: 9px;
+            line-height: 1.8;
+            color: #475569;
+        }
+
+        footer {
+            background: #172554;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+            font-size: 13px;
+        }
+
+        @media(max-width: 750px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .courses {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Student<span>Hub.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#announcements">Announcements</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Your Academic Space, All in One Place.</h1>
+
+        <p>
+            Welcome to Student Hub, a simple academic resource portal
+            designed to help students explore course information,
+            access learning resources and stay updated with announcements.
+        </p>
+
+        <a href="#courses">Explore Courses</a>
+    </section>
+
+    <section class="container" id="courses">
+        <div class="section-heading">
+            <h2>Academic Resources</h2>
+            <p>Explore some of the major study areas available on our portal.</p>
+        </div>
+
+        <div class="courses">
+
+            <div class="course-card">
+                <span class="number">01 / PROGRAMMING</span>
+                <h3>Python Programming</h3>
+                <p>
+                    Learn programming fundamentals, problem solving,
+                    functions and object-oriented programming concepts.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <span class="number">02 / WEB DEVELOPMENT</span>
+                <h3>Web Technologies</h3>
+                <p>
+                    Explore HTML, CSS, JavaScript and backend
+                    development concepts for modern web applications.
+                </p>
+            </div>
+
+            <div class="course-card">
+                <span class="number">03 / CLOUD COMPUTING</span>
+                <h3>Cloud Computing</h3>
+                <p>
+                    Understand cloud infrastructure, hosting,
+                    deployment, virtualization and CI/CD pipelines.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container" id="announcements">
+        <div class="section-heading">
+            <h2>Latest Announcements</h2>
+            <p>Stay informed about academic activities and updates.</p>
+        </div>
+
+        <div class="announcements">
+
+            <div class="announcement">
+                <h3>Course Resources</h3>
+                <p>Study resources and course materials can be organized by subject.</p>
+            </div>
+
+            <div class="announcement">
+                <h3>Academic Updates</h3>
+                <p>Important academic announcements can be displayed here.</p>
+            </div>
+
+            <div class="announcement">
+                <h3>Project Submissions</h3>
+                <p>Keep track of upcoming assignments and project activities.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container" id="about">
+        <div class="section-heading">
+            <h2>About Student Hub</h2>
+        </div>
+
+        <div class="about">
+            Student Hub is a group-developed web application created
+            as part of a Cloud Computing practical project. It uses
+            Python Flask for backend development and HTML and CSS
+            for its user interface. The application will be deployed
+            through a GitHub Actions CI/CD pipeline on Microsoft Azure
+            App Service.
+        </div>
+    </section>
+
+    <footer>
+        <p>Student Hub | Cloud Computing Group Project</p>
+        <p>Developed using Python Flask, HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
